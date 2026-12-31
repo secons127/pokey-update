@@ -1,0 +1,4 @@
+{
+ "manifest": "{\"version\": \"0.4.0\", \"code\": 5, \"notes\": \"앱 이름이 Pokey로 바뀌고 업데이트 버튼이 생겼어요.\", \"apk\": {\"path\": \"Pokey.apk\", \"size\": 26576160, \"sha256\": \"d5f8689859759d793170b02188ca3139b0ada151b21deb7514d02317dea59e07\"}, \"pc\": {\"path\": \"Pokey-PC.zip\", \"size\": 35989, \"sha256\": \"4448d4cff78340c832f95d0b59a5737a202cf08f80d163bc6aed8e166f6c2ca1\"}}",
+ "signature": "RqSaLEYXQs320T8rTZdPdZoarR+h4iIRy8o81X5ZVP4Gl/959223zKKS/uSV0O9rfwlDE8+ptVcWN1VMcMniz9ZaLb/M+0gTTp6PB9vVHsMpDyJhPAtQE4ydW9/nRGtDP/8MLZ7H5YlCwOjXIqU83TBezdf1fVJGZMYK+3GKE1vf48SmF3F1JF3gaJY47W4SP2MdkVvQlu5Ru9GHHSQCqe1nuQZV14gK6aSk0/eZlVK5FHdvqiZBIce46v1O4QBk+iurqA5PvGh4Zu3bOw50A4l04Ja1xzaUtHmZCOpe9X+0/SdPoNpF4qtUYBCg1X5c8FEPTK4J/QM/0sdUg/PMPw=="
+}
